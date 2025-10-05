@@ -1,0 +1,4 @@
+# Every serial with format LLLNNN, where L - letter, N - number, should grant access
+ABC123, Access granted
+WXY000, Access granted
+TEST9999, Access denied

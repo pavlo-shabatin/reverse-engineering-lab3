@@ -1,0 +1,4 @@
+# Every serial with format LLLL999, where L - letter, should grant access
+anna999,Access granted
+mel999,Access denied
+mark999,Access denied

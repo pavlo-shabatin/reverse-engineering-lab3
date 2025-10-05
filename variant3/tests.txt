@@ -1,0 +1,5 @@
+# Every serial with format LLLLxyz, where L - letter and LLLL is a palindrome, should grant access
+annaxyz,Access granted
+markxyz,Access denied
+noonxyz,Access granted
+testxyz,Access denied

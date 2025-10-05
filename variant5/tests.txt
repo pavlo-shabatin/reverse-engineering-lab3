@@ -1,0 +1,4 @@
+# Every serial with format LLLNNN, where L - letter, N - number and sum of NNN is 10, should grant access
+ana123,Access denied
+mike000,Access denied
+tom190,Access granted

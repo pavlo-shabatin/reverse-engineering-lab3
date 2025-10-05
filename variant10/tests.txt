@@ -1,0 +1,4 @@
+# Every serial with format L*3+QWQ, where L - letter, *3+ - more than three, should grant access and ignore whitespaces
+alice QWQ,Access granted
+ro manQWQ,Access granted
+saraQWQ,Access granted

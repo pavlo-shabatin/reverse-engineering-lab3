@@ -1,0 +1,4 @@
+# Every serial with format LLLL007, where L - letter, should grant access
+mark007,Access granted
+kram007,Access granted
+john007,Access granted
